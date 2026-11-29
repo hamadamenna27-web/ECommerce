@@ -1,3 +1,6 @@
+
+#region Models
+
 namespace ECommerce.Models
 {
     public class ErrorViewModel
@@ -18,3 +21,4 @@ namespace ECommerce.Models
     }
 
 }
+#endregion
